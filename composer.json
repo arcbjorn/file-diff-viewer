@@ -1,0 +1,16 @@
+{
+    "name": "arcbjorn/file-diff-viewer",
+    "description": "Side-by-side and unified diff viewer with syntax highlighting",
+    "type": "library",
+    "require": {
+        "php": "^7.2",
+        "sebastian/diff": "^3.0",
+        "jfcherng/php-diff": "^6.0",
+        "scrivo/highlight.php": "^9.15"
+    },
+    "autoload": {
+        "psr-4": {
+            "Arcbjorn\\Diff\\": "src/"
+        }
+    }
+}
